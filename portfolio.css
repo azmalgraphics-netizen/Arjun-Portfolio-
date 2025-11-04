@@ -1,0 +1,77 @@
+ *{
+padding: 0px;
+ margin: 0px;
+ font-family: sans-serif;
+  scroll-behavior: smooth;
+        }
+     
+
+.portfolio{
+    background-color: rgb(4, 0, 253);
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+}
+.portfoliobg{ height: 300px;
+    background-image: linear-gradient(rgba(0, 68, 255, 0.458)), url(  himilo/work.webp );
+    background-position: center;
+    background-size: cover;
+    display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 0px 0px 20px 20px;
+
+}
+        
+        header{
+            height: 88px;
+            padding-left: 20px;
+            padding-right: 20px;
+            display: flex;
+    align-items: center;
+            justify-content: space-between;
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.595);
+            position: relative;
+color: rgb(0, 38, 255);
+        }
+
+        .header div{
+
+margin-left: 200px;
+            margin-top: 200px;
+        }
+
+
+        
+
+        
+        nav a{
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+            font-family: sans-serif;
+            color: rgb(4, 0, 255);
+text-align: center;
+
+        }
+        div h1{
+
+            text-align: center;
+            margin-top: 17px;
+            color: rgb(255, 255, 255);
+            font-size: 80px;
+        }
+        
+  
+ 
+
+
+ 
+
+.contact{
+    background-color: rgb(0, 4, 255);
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+}
+ 
